@@ -1,0 +1,45 @@
+# Build artifacts
+build/
+.gradle/
+captures/
+.externalNativeBuild/
+.cxx/
+*.iml
+
+# IDE specific - IntelliJ / Android Studio
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/shelf/
+.idea/dictionaries
+.idea/libraries
+.idea/modules.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/deploymentTargetSelector.xml
+.idea/caches/
+.idea/codeStyles/
+.idea/compiler.xml
+.idea/gradle.xml
+.idea/misc.xml
+.idea/runConfigurations.xml
+.idea/vcs.xml
+
+# Local configuration
+local.properties
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Kotlin
+.kotlin/
+
+# Signing & Keys
+*.jks
+*.keystore
+*.p12
+google-services.json
+
+# Logs & Profiling
+*.log
+*.hprof
